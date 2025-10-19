@@ -1,0 +1,9 @@
+# Ignore recomendações comuns
+*.env
+secrets.*
+*.pfx
+/.vscode
+/.idea
+/bin/
+/obj/
+*.log
